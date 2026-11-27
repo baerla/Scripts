@@ -1,0 +1,4 @@
+__pycache__
+received/**
+dmarc-analysis/**
+.DS_Store
